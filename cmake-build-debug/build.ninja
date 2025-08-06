@@ -66,7 +66,8 @@ build CMakeFiles/jetbrainsproject.dir/main.c.obj: C_COMPILER__jetbrainsproject_u
 
 build jetbrainsproject.exe: C_EXECUTABLE_LINKER__jetbrainsproject_Debug CMakeFiles/jetbrainsproject.dir/main.c.obj
   FLAGS = -g
-  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  LINK_LIBRARIES = -lHPS3D160_SDK_X64  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  LINK_PATH = -LC:/Users/Dell/Documents/LIDARR/4.8.2025/jetbrainsproject/lib
   OBJECT_DIR = CMakeFiles\jetbrainsproject.dir
   POST_BUILD = cd .
   PRE_LINK = cd .

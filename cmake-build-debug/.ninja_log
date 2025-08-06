@@ -1,4 +1,4 @@
 # ninja log v5
-5	143	7760213500266628	CMakeFiles/jetbrainsproject.dir/main.c.obj	1c70cb0b919ce7b8
-145	361	7760213502382091	jetbrainsproject.exe	ef6e3d6fb76d0acb
-5	319	7761915515496892	build.ninja	f2188ea8f86fd81
+14	1502	7761996896451022	CMakeFiles/jetbrainsproject.dir/main.c.obj	46658597812c4179
+1503	1672	7761996898104080	jetbrainsproject.exe	9faa6852f9ae0a51
+2	281	7761997574222700	build.ninja	f2188ea8f86fd81
